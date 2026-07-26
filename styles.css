@@ -1,0 +1,87 @@
+/* Main App */
+.stApp{
+    background:#0b1220;
+    color:white;
+}
+
+/* Header */
+.main-title{
+    text-align:center;
+    font-size:42px;
+    font-weight:700;
+    color:#00E5FF;
+}
+
+.subtitle{
+    text-align:center;
+    color:#B0BEC5;
+    font-size:18px;
+}
+
+/* Cards */
+
+.card{
+    background:#182433;
+    padding:20px;
+    border-radius:15px;
+    border:1px solid #263547;
+    box-shadow:0px 0px 20px rgba(0,255,255,.08);
+}
+
+/* Prediction */
+
+.safe{
+
+    background:#093d1b;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    color:#90EE90;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+.phishing{
+
+    background:#450b0b;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    color:#ff6666;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+/* Buttons */
+
+.stButton>button{
+
+    width:100%;
+
+    border-radius:12px;
+
+    height:55px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+
+    background:#101826;
+
+}
